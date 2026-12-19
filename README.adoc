@@ -8,3 +8,4 @@
 * link:you-are-not-your-adhd.adoc[당신이 ADHD라고 해서, ADHD가 당신은 아니다]
 * link:the-old-man-and-the-sea.adoc[노인과 바다]
 * link:bartleby-the-scrivener.adoc[필경사 바틀비]
+* link:the-art-of-extractive-reading.adoc[초서 독서법]
