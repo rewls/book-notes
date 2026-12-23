@@ -1,14 +1,98 @@
 = 독서 기록
+:toc: left
 
-* link:the-fall.adoc[전락]
-* link:what-men-live-by.adoc[사람은 무엇으로 사는가]
-* link:ivan-the-fool.adoc[바보 이반]
-* link:the-giants-notes.adoc[거인의 노트]
-* link:why-cant-i-concentrate.adoc[나는 왜 집중하지 못하는가]
-* link:you-are-not-your-adhd.adoc[당신이 ADHD라고 해서, ADHD가 당신은 아니다]
-* link:the-old-man-and-the-sea.adoc[노인과 바다]
-* link:bartleby-the-scrivener.adoc[필경사 바틀비]
-* link:the-art-of-extractive-reading.adoc[초서 독서법]
-* link:on-bullshit.adoc[개소리에 대하여]
-* link:quantum-reading-method.adoc[퀀텀 독서법]
-* link:animal-farm.adoc[동물농장]
+== 2026
+
+[%autowidth]
+|===
+|월		|그래프		|기록 수
+
+|12월	|███████	|7
+|11월	|█████		|5
+|===
+
+=== 12월
+
+[%autowidth]
+|===
+|번호	|제목	|작가	|유형	|날짜
+
+|1
+|link:you-are-not-your-adhd.adoc[당신이 ADHD라고 해서, ADHD가 당신은 아니다]
+|김강우
+|비문학
+|3일
+
+|2
+|link:the-old-man-and-the-sea.adoc[노인과 바다]
+|어니스트 헤밍웨이
+|중편 소설
+|12일
+
+|3
+|link:bartleby-the-scrivener.adoc[필경사 바틀비]
+|허먼 멜빌
+|중편 소설
+|18일
+
+|4
+|link:the-art-of-extractive-reading.adoc[초서 독서법]
+|김병완
+|비문학
+|19일
+
+|5
+|link:on-bullshit.adoc[개소리에 대하여]
+|해리 G. 프랭크퍼트
+|비문학
+|21일
+
+|6
+|link:quantum-reading-method.adoc[퀀텀 독서법]
+|김병완
+|비문학
+|23일
+
+|7
+|link:animal-farm.adoc[동물농장]
+|조지 오웰
+|중편 소설
+|23일
+|===
+
+=== 11월
+
+[%autowidth]
+|===
+|번호	|제목	|작가	|유형	|날짜
+
+|1
+|link:the-fall.adoc[전락]
+|알베르 카뮈
+|장편 소설
+|24일
+
+|2
+|link:what-men-live-by.adoc[사람은 무엇으로 사는가]
+|레프 톨스토이
+|단편 소설
+|24일
+
+|3
+|link:ivan-the-fool.adoc[바보 이반]
+|레프 톨스토이
+|단편 소설
+|24일
+
+|4
+|link:the-giants-notes.adoc[거인의 노트]
+|김익한
+|비문학
+|25일
+
+|5
+|link:why-cant-i-concentrate.adoc[나는 왜 집중하지 못하는가]
+|반건호
+|비문학
+|29일
+|===
