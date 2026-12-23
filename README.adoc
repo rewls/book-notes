@@ -11,3 +11,4 @@
 * link:the-art-of-extractive-reading.adoc[초서 독서법]
 * link:on-bullshit.adoc[개소리에 대하여]
 * link:quantum-reading-method.adoc[퀀텀 독서법]
+* link:animal-farm.adoc[동물농장]
